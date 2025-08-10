@@ -1,0 +1,42 @@
+<section class=" py-5 min-vh-100">
+    <div class="container" >
+        <h1 class="text-center fw-bold text-uppercase display-6 pt-5 mt-5">contact section</h1>
+        <div class="text-center my-icon position-relative ">
+            <i class="fa-solid fa-star"></i>
+        </div>
+    </div>
+
+    <div class=" py-3  ">
+        <div  class="w-100  d-flex flex-column align-items-center gap-2 ">
+            <div class="position-relative w-50 ">
+                <h6 class="pt-4 position-absolute z-n1 "> User Name :</h6>
+            </div>
+            <input [(ngModel)]="userText" (input)="check()" class="  border-bottom border-2 rounded  my-input w-50 p-2  my-3 " type="text" placeholder="User Name" >
+        </div>
+        <div  class="w-100 d-flex flex-column align-items-center gap-2 ">
+            <div class="position-relative w-50 ">
+                <h6 id="text2" class="pt-4 position-absolute z-n1 "> User Age :</h6>
+            </div>
+            <input [(ngModel)]="userText2" (input)="check2()" class="  border-bottom border-2 rounded  my-input w-50 p-2  my-3 " type="text" placeholder="User Age" >
+        </div>
+        <div  class="w-100 d-flex flex-column align-items-center gap-2 ">
+            <div class="position-relative w-50 ">
+                <h6 id="text3" class="pt-4 position-absolute z-n1 "> User Email :</h6>
+            </div>
+            <input [(ngModel)]="userText3" (input)="check3()" class="  border-bottom border-2 rounded  my-input w-50 p-2  my-3 " type="email" placeholder="User Email" >
+        </div>
+        <div  class="w-100 d-flex flex-column align-items-center gap-2 ">
+            <div class="position-relative w-50 ">
+                <h6 id="text4" class="pt-4 position-absolute z-n1 "> User Password :</h6>
+            </div>
+            <input [(ngModel)]="userText4" (input)="check4()" class=" border-bottom border-2 rounded  my-input w-50 p-2  my-3 " type="password" placeholder="User Password" >
+        </div>
+        <div  class="py-3 w-50 d-flex mx-auto">
+            <button  class="btn my-btn text-white">Send Message</button>
+        </div>
+</div>
+
+
+</section>
+<app-information/>
+<app-footer/>

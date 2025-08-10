@@ -1,0 +1,33 @@
+.my-section{
+    background-color: #1ABC9C;
+    min-height: 100vh;
+}
+h1 {
+    color: #ffffff;
+}
+.my-icon{
+    color: #ffffff;
+    position: relative;
+}
+ 
+.my-icon::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 52.5%;
+    transform: translateY(10px);
+    border-bottom: 4px solid #ffffff;
+    width: 75px ;
+}
+.my-icon::after{
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 52.5%;
+    transform: translateY(10px);
+    border-bottom: 4px solid #ffffff;
+    width: 75px ;
+}
+.my-img img{
+    width: 250px;
+}

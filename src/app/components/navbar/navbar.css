@@ -1,0 +1,10 @@
+.my-nav{
+    background-color: rgb(44, 62, 80);
+    z-index: 99999;
+}
+.nav-link.active{
+    background-color: #1ABC9C;
+}
+#NavBar{
+    transition: 0.5s;
+}

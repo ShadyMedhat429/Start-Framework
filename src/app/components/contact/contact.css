@@ -1,0 +1,41 @@
+.my-section{
+    background-color: #1ABC9C;
+}
+h1 {
+    color: #2c3e50;
+}
+.my-icon{
+    color: #2c3e50;
+    position: relative;
+}
+.my-icon::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 52.5%;
+    transform: translateY(10px);
+    border-bottom: 4px solid #2C3E50;
+    width: 75px ;
+}
+.my-icon::after{
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 52.5%;
+    transform: translateY(10px);
+    border-bottom: 4px solid #2C3E50;
+    width: 75px ;
+}
+h6{
+    transition: 0.3s;
+    color: #1ABC9C;
+}
+.my-input{
+border: 0 solid transparent;
+ }
+.my-input:focus{
+outline-width: 0;
+ }
+ .my-btn{
+    background-color: #1ABC9C;
+ }

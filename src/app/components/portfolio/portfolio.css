@@ -1,0 +1,58 @@
+h1 {
+    color: #2c3e50;
+}
+.my-icon{
+    color: #2c3e50;
+    position: relative;
+}
+ 
+.my-icon::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 52.5%;
+    transform: translateY(10px);
+    border-bottom: 4px solid #2c3e50;
+    width: 100px ;
+}
+.my-icon::after{
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 52.5%;
+    transform: translateY(10px);
+    border-bottom: 4px solid #2c3e50;
+    width: 100px ;
+}
+
+.my-layer{
+    position: absolute;
+    /* position: relative; */
+    top: 0%;
+    bottom: 0%;
+    background-color: #1ebc9cc8;
+    opacity: 0;
+    transition: 0.5s;
+}
+.my-card:hover .my-layer{
+    opacity: 1;
+ }
+ .my-layer i{
+    color: white;
+ }
+ .my-click{
+    position: absolute;
+    width: 50%;
+     align-self: center;
+ }
+ .my-bg{
+    background-attachment: fixed;
+    background-color: #0d6dfd50;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 999999;
+ }
+
